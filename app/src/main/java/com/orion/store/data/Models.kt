@@ -116,7 +116,7 @@ data class StoreCollection(
 object Defaults {
     const val CACHE_VERSION = "v1_6"
     const val NETWORK_TIMEOUT_MS = 8000L
-    const val RELEASES_API = "https://api.github.com/repos/RookieEnough/Orion-Store/releases?per_page=8"
+    const val RELEASES_API = "https://api.github.com/repos/mdmsk9805/PolarisStore/releases?per_page=8"
     const val MIRROR_JSON = "https://raw.githubusercontent.com/RookieEnough/Orion-Data/data/mirror.json"
     /** owner/repo (lowercase) to GitHub stars, built by the mirror workflow so the app never spends API calls on it. */
     const val STARS_JSON = "https://raw.githubusercontent.com/RookieEnough/Orion-Data/data/stars.json"
@@ -157,7 +157,7 @@ object Defaults {
     val DEV_PROFILE = DevProfile("RookieZ", "https://i.pinimg.com/originals/12/79/48/127948a3253396796874286570740594.jpg", "Building the open web, one commit at a time. No ads, no tracking, just code.")
     const val SUPPORT_EMAIL = "orionstoredev@gmail.com"
     const val EASTER_EGG = "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
-    const val SELF_PACKAGE = "com.orion.store"
+    const val SELF_PACKAGE = "com.mdmsk.polaris"
     const val UNITY_GAME_ID = "5996387"
     val PACKAGE_SUFFIXES = listOf(
         ".preview", ".debug", ".test", ".beta", ".canary", ".dev", ".alpha", ".nightly", ".staging", ".release",
