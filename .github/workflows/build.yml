@@ -31,7 +31,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           APK=$(ls app/build/outputs/apk/release/*.apk | head -1)
-          cp "$APK" PolarisStore-3.0.0-md1.apk
+          cp "$APK" PolarisStore-3.0.0-md2.apk
           git archive --format=zip -o PolarisStore-source.zip HEAD
           true
-          gh release create md1 PolarisStore-3.0.0-md1.apk PolarisStore-source.zip --title "Polaris Store 3.0.0 (md1)" --notes "Renamed build of Orion Store (GPL-3.0) by RookieEnough. Package com.mdmsk.polaris. Source: this repo plus rename-polaris.sh. Original: https://github.com/RookieEnough/Orion-Store"
+          gh release create md2 PolarisStore-3.0.0-md2.apk PolarisStore-source.zip --title "Polaris Store 3.0.0 (md2)" --notes "Re-signed with rotated mdmsk key (2 Dec 2026); uninstall any md1 build before installing. Renamed build of Orion Store (GPL-3.0) by RookieEnough. Package com.mdmsk.polaris. Source: this repo plus rename-polaris.sh. Original: https://github.com/RookieEnough/Orion-Store"
